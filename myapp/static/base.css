@@ -1,0 +1,121 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary-color: #007bff;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style-type: none;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header,
+footer {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+header.students-header {
+  background-color: #ff5722;
+}
+header .container,
+footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 10px;
+  width: 100%;
+}
+.logo a {
+  font-size: 32px;
+  font-weight: bold;
+  color: #007bff !important;
+}
+header nav a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 20px;
+  font-size: 18px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+header nav a::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: var(--primary-color);
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+header nav a:hover::after {
+  width: 100%;
+}
+header nav a:hover {
+  color: #007bff;
+}
+header nav ul {
+  display: flex;
+  align-items: center;
+}
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #0056b3;
+}
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+main {
+  min-height: 100vh;
+  padding-block: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  margin-top: 50px;
+}
+table thead {
+  background-color: #007bff;
+  color: white;
+}
+table thead:hover {
+  background-color: #007bff;
+}
+
+table th,
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+.delete-btn {
+  color: red;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
