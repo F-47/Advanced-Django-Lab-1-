@@ -1,11 +1,15 @@
 from django.urls import path, include
 from . import views
+from django.conf import settings
+
 
 urlpatterns = [
-    path('silk/', include('silk.urls', namespace='silk')),
-    # path('movies/', views.movie_list, name='movie_list'),
-    # path('increment_ratings/', views.increment_ratings, name='increment_ratings'),
-    # path('movies_lab2_step1/', views.movie_list_lab2_step1, name='movies_lab2_step1'),
-    # path('movies_lab2_step3/', views.movie_list_lab2_step3, name='movies_lab2_step3'),
-    # path('movies_lab2_step3_values/', views.movie_list_lab2_step3_values, name='movies_lab2_step3_values'),
+    path('trigger-tasks/', views.trigger_tasks, name='trigger_tasks'),
 ]
+
+
+if settings.DEBUG:
+    import debug_toolbar
+    urlpatterns = [
+        path('__debug__/', include(debug_toolbar.urls)),
+    ] + urlpatterns

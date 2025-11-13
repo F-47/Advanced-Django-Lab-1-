@@ -4,22 +4,11 @@
     <title>Movies</title>
 </head>
 <body>
-<h1>Movie List</h1>
-<table border="1">
-    <tr>
-        <th>Title</th>
-        <th>Year</th>
-        <th>Genres</th>
-        <th>Ratings Count</th>
-    </tr>
+<h1>Movies</h1>
+<ul>
     {% for movie in movies %}
-    <tr>
-        <td>{{ movie.title }}</td>
-        <td>{{ movie.year }}</td>
-        <td>{{ movie.genres }}</td>
-        <td>{{ movie.ratings_count }}</td>
-    </tr>
+    <li>{{ movie.title }} ({{ movie.year }}) - {{ movie.genres }}</li>
     {% endfor %}
-</table>
+</ul>
 </body>
 </html>
